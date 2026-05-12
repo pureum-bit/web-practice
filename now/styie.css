@@ -1,0 +1,143 @@
+/* 전체 공통 스타일 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* body 공통 스타일 */
+body {
+  font-family: 'malgun Gothic', sans-serif;
+  background-color: #fdfaf5;
+  color: #4a343e; /*부드러운 다크브라운*/
+}
+
+/* hEader : 상단 네빅게이션 바 */
+
+header {
+  display: flex;
+  justify-content: space-between; /*양 사이드 맞춤*/
+  align-items: center; /*로고와 메뉴(네비)가 위 아래 (수직) 정중앙에 위치*/
+  padding: 20px 10%;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+  /* 상단 고정 코드 */
+  position: sticky;
+  top: 0;
+  z-index: 10000;
+}
+
+/* logo 문자 */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #8b5a2b;
+}
+
+/* 네비게이션 메뉴 스타일 */
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #4a342e;
+  font-weight: bold;
+}
+
+/* hero(main 대문) */
+.hero {
+  height: 400px;
+  background-color: #efe0d0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 30px;
+  font-size: 16px;
+  background-color: #8b5a2b;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* 메뉴 섹션 */
+.menu-section {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.menu-section h2 {
+  margin-bottom: 40px;
+}
+
+/* 메뉴 그리드 (Grid): 3개의 카드를 가로 방향을 배치 */
+.menu-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+/* 개별 메뉴 카드 */
+.menu-item {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 30%;
+}
+
+.menu-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 5px;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+}
+
+.menu-item h3 {
+  margin: 15px 0 5px;
+}
+
+/* Footer */
+footer {
+  padding: 40px;
+  background-color: #4a342e;
+  color: #fff;
+  text-align: center;
+}
+
+/* 스마트폰 크기(768px이하) 반응형 */
+@media (max-width: 768px) {
+  /* 화면이 좁아지면 가로로 나열되던 요소들이 세로로 쌓여야 한다 */
+  header,
+  .menu-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+  nav ul li {
+    margin: 5px 0;
+  }
+  .menuitem {
+    width: 100px;
+  }
+}
